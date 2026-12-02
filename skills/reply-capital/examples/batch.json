@@ -1,0 +1,26 @@
+{
+  "accounts": [
+    "ada",
+    "ben"
+  ],
+  "replies": [
+    {
+      "account": "ada",
+      "post": "Most creators price their integrations too low.",
+      "reply": "The integrations I logged got a higher floor once usage days were included.",
+      "kind": "fact",
+      "new_information": "usage days",
+      "would_answer": true,
+      "reason": "The post is about pricing and the reply adds usage days, so the author can answer with a number."
+    },
+    {
+      "account": "ben",
+      "post": "A lower rate is always the way to win the brand.",
+      "reply": "A lower rate does not win the brand when usage days are counted separately.",
+      "kind": "disagreement",
+      "new_information": "usage days are counted separately",
+      "would_answer": true,
+      "reason": "The post claims a lower rate always wins, and the reply disputes that with usage days."
+    }
+  ]
+}
